@@ -1,5 +1,5 @@
 # TEApoia REST API (`teapoia-pwa-api`)
-**Backend Oficial do Projeto TEApoia — Trabalho de Conclusão de Curso (Análise e Desenvolvimento de Sistemas)**
+**Backend Oficial do Projeto TEApoia **
 
 API RESTful desenvolvida em **Node.js 22 + Express + TypeScript + Prisma ORM + Zod**, projetada para dar suporte à arquitetura **Local-First (Offline-First)** do aplicativo PWA **TEApoia**, voltado à autorregulação sensorial, comunicação assistiva (CAA) e apoio a pessoas no espectro autista (TEA).
 
